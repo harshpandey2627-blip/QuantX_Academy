@@ -1,0 +1,29 @@
+QUANTX ACADEMY — MERGED PWA + SMS PORTAL + YOUTUBE
+
+BEFORE DEPLOYMENT
+[ ] Node.js 20+ available
+[ ] PostgreSQL database created and DATABASE_URL configured
+[ ] SESSION_SECRET set to a unique random value (32+ characters)
+[ ] Twilio Verify SMS service created
+[ ] TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN and TWILIO_VERIFY_SERVICE_SID configured
+[ ] YOUTUBE_CHANNEL_URL set to the official QuantX Academy channel URL
+[ ] YOUTUBE_CHANNEL_ID set to the channel ID beginning with UC
+[ ] Optional: YOUTUBE_UPLOADS_PLAYLIST_ID set if using a custom playlist
+[ ] NODE_ENV=production and HTTPS enabled
+[ ] DATABASE_SSL configured to match the database host
+[ ] Privacy notice, student consent and data-retention policy published
+
+RUN
+1. Copy .env.example to .env and fill in real values.
+2. Run npm install
+3. Run npm start
+4. Open the HTTPS site and test registration with an authorized phone number.
+5. Verify OTP, logout, log back in, and test the PWA install prompt.
+6. Confirm the YouTube channel link and latest uploads display correctly.
+
+IMPORTANT
+- Never commit or share .env.
+- SMS delivery and database persistence require real provider/database credentials.
+- Browser PWA installation requires HTTPS (localhost is allowed for development).
+- Course selections are currently browser-local, not synchronized across devices.
+- The YouTube channel URL and ID must be supplied by the academy owner.
